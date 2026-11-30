@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+}
+
+.navigation {
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.navigation .active {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+h1 {
+  margin-top: 28px;
+}
+
+.table-container {
+  height: 600px;
+  width: 100%;
+}
+
+p {
+  color: #555;
+  font-size: 14px;
+}
+
+.list-controls {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 16px 0;
+}
